@@ -234,7 +234,7 @@ This engine is built for **clarity over performance** — the goal is to show ev
 
 ```bash
 pip install numpy tiktoken transformers torch
-python gpt2_inference_engine.py
+python inference_engine.py
 ```
 
 Weights (~548 MB) are downloaded from HuggingFace on first run and cached locally. No GPU required — runs on CPU only.
@@ -244,7 +244,7 @@ Weights (~548 MB) are downloaded from HuggingFace on first run and cached locall
 ## File Structure
 
 ```
-gpt2_inference_engine.py
+inference_engine.py
 │
 ├── load_weights()          # pull from HuggingFace, convert to NumPy dicts
 ├── gelu()                  # approximate tanh activation
