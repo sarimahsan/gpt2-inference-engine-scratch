@@ -1,0 +1,54 @@
+Loading weights from 'gpt2'...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100% 148/148 [00:00<00:00, 2580.05it/s, Materializing param=transformer.wte.weight]
+GPT2LMHeadModel LOAD REPORT from: gpt2
+Key                  | Status     |  | 
+---------------------+------------+--+-
+h.{0...11}.attn.bias | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  ✓ 149 weight arrays loaded
+
+=======================================================
+  GPT-2 Architecture (derived from weights)
+=======================================================
+  vocab_size    : 50,257
+  n_embd        : 768
+  n_ctx         : 1,024
+  n_layer       : 12
+  n_head        : 12
+  head_dim      : 64
+  ffn_inner_dim : 3,072
+
+  Total parameters: 163,037,184  (~163M)
+=======================================================
+
+
+[Demo 1] Greedy decoding
+Prompt tokens (5): [464, 3616, 286, 1204, 318]
+Generating 20 tokens  [temp=0.0, top_k=0]
+
+────────────────────────────────────────────────────────────
+The meaning of life is not the same as the meaning of death.
+
+The meaning of life is not the same as
+────────────────────────────────────────────────────────────
+
+
+[Demo 2] Temperature=0.8, top_k=50
+Prompt tokens (4): [818, 262, 3726, 11]
+Generating 30 tokens  [temp=0.8, top_k=50]
+
+────────────────────────────────────────────────────────────
+In the beginning, we were just going to leave to go to the village and go out there to fight the wolves and to live our lives in peace, and we needed
+────────────────────────────────────────────────────────────
+
+
+[Demo 3] Temperature=1.2 (more creative)
+Prompt tokens (4): [7454, 2402, 257, 640]
+Generating 30 tokens  [temp=1.2, top_k=40]
+
+────────────────────────────────────────────────────────────
+Once upon a time such as that, the two are faced as they have been by different parties, for whom the great powers are equal in power as in the world,
+────────────────────────────────────────────────────────────
